@@ -1,0 +1,5 @@
+bin/
+obj/
+
+BuildNumber.txt.lock
+BuildNumber.txt.*.pending
